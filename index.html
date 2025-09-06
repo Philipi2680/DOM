@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="A webpage about my hobby — basketball, featuring interactive JavaScript and SEO best practices." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Hobby: Basketball</title>
+
+  <style>
+    /* Full screen flex container for centering */
+    body, html {
+      height: 100%;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-image: url('https://images.pexels.com/photos/1331750/pexels-photo-1331750.jpeg?cs=srgb&dl=pexels-spencerlind1-1331750.jpg&fm=jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center center;
+      background-attachment: fixed;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center; /* center text */
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    /* Wrapper to limit width */
+    .container {
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 30px 40px;
+      border-radius: 10px;
+      max-width: 700px;
+      width: 100%;
+    }
+
+    h1, h2 {
+      margin: 0 0 15px;
+      text-shadow: 1px 1px 2px #000;
+    }
+
+    p {
+      margin: 15px 0;
+      font-size: 18px;
+      line-height: 1.5;
+    }
+
+    button {
+      margin: 10px 5px;
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #e67e22;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #d35400;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 15px 0 0;
+    }
+
+    li {
+      margin: 5px 0;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Welcome to My Basketball Page</h1>
+    <h2>Why I Love Playing Basketball</h2>
+
+    <p id="text-paragraph">Basketball is my favorite hobby. I enjoy the energy, teamwork, and skill it takes to play the game.</p>
+
+    <button onclick="changeText()">Change Description</button>
+    <button onclick="addListItem()">Add Favorite Thing</button>
+    <button onclick="removeElement()">Remove a Favorite</button>
+
+    <ul id="myList">
+      <li>Playing point guard</li>
+    </ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
